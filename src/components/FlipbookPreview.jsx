@@ -4,7 +4,6 @@ import { getTemplate } from '../styles/templates'
 import { downloadPDF, printPDF } from '../utils/pdfGenerator'
 import InteractiveButton from './InteractiveButton'
 import ErrorBanner from './ErrorBanner'
-import { useEffect, useState } from "react";
 
 /**
  * FlipbookPreview Component

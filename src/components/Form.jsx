@@ -22,9 +22,3 @@ export default function Form() {
     </form>
   );
 }
-
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview"
-},
